@@ -1,0 +1,14 @@
+# Build output
+build/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Editor / OS junk
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
